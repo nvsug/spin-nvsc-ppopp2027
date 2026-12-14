@@ -28,7 +28,7 @@ The timing of the schedule will be announced when the conference organizers prov
 ## Key Dates
 
 Note that these are currently approximate
-- Submission Deadline: January 12, 2027 (AoE)
+- Submission Deadline: January 16, 2027 (AoE)
 - Notification: February 21, 2027
 - Camera Ready Deadline: March 14, 2027 (AoE)
 - Workshop: March 21
